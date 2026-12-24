@@ -1,1 +1,8 @@
+<<<<<<< Updated upstream
 hello i am vivek sharma
+=======
+hello i
+am vivek sharma
+i am from bihar 
+i  have 
+>>>>>>> Stashed changes
