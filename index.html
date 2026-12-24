@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Guide - Learn GitHub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">Git<span>Hub.</span></a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#commands">Commands</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="themeBtn" class="theme-btn" aria-label="Toggle theme">🌙</button>
+                <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tag">WELCOME TO GITHUB WORLD</p>
+            <h1>Build. Share. <span>Collaborate.</span></h1>
+            <p class="hero-description">
+                GitHub is a platform where developers store code,
+                manage projects and collaborate with developers
+                around the world.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#about" class="btn primary-btn">Explore GitHub</a>
+                <a href="https://github.com" target="_blank" class="btn secondary-btn">
+                    Visit GitHub ↗
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="github-icon">🐙</div>
+            <h2>GitHub</h2>
+            <p>Where developers build together.</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="section-heading">
+            <p class="tag">INTRODUCTION</p>
+            <h2>What is <span>GitHub?</span></h2>
+        </div>
+
+        <p class="about-text">
+            GitHub is a cloud-based platform used by developers
+            to store, manage and share their source code.
+            It uses Git, a version control system, to track
+            changes in projects and help multiple developers
+            work together.
+        </p>
+
+        <div class="info-grid">
+            <div class="info-card">
+                <div class="card-icon">📁</div>
+                <h3>Repository</h3>
+                <p>A repository is a place where your project files and code are stored.</p>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon">📌</div>
+                <h3>Commit</h3>
+                <p>A commit saves a snapshot of changes made to your project.</p>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon">🌐</div>
+                <h3>Collaboration</h3>
+                <p>Work with other developers on the same project.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section features" id="features">
+        <div class="section-heading">
+            <p class="tag">WHY GITHUB?</p>
+            <h2>GitHub <span>Features</span></h2>
+        </div>
+
+        <div class="feature-grid">
+            <div class="feature-card">
+                <h3>🚀 Version Control</h3>
+                <p>Track every change in your source code.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>👨‍💻 Team Collaboration</h3>
+                <p>Work with developers from anywhere in the world.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🔀 Branching</h3>
+                <p>Create separate branches to work on new features.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🔄 Pull Requests</h3>
+                <p>Review and merge code changes with your team.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🐛 Issue Tracking</h3>
+                <p>Report bugs and manage project tasks.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🌍 GitHub Pages</h3>
+                <p>Host static websites directly from GitHub repositories.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Commands Section -->
+    <section class="section commands" id="commands">
+        <div class="section-heading">
+            <p class="tag">LEARN GIT</p>
+            <h2>Important Git <span>Commands</span></h2>
+        </div>
+
+        <div class="command-list">
+
+            <div class="command">
+                <div>
+                    <h3>Initialize Repository</h3>
+                    <code>git init</code>
+                </div>
+                <button class="copy-btn" data-copy="git init">Copy</button>
+            </div>
+
+            <div class="command">
+                <div>
+                    <h3>Check Status</h3>
+                    <code>git status</code>
+                </div>
+                <button class="copy-btn" data-copy="git status">Copy</button>
+            </div>
+
+            <div class="command">
+                <div>
+                    <h3>Add Files</h3>
+                    <code>git add .</code>
+                </div>
+                <button class="copy-btn" data-copy="git add .">Copy</button>
+            </div>
+
+            <div class="command">
+                <div>
+                    <h3>Commit Changes</h3>
+                    <code>git commit -m "first commit"</code>
+                </div>
+                <button class="copy-btn" data-copy='git commit -m "first commit"'>Copy</button>
+            </div>
+
+            <div class="command">
+                <div>
+                    <h3>Push Code</h3>
+                    <code>git push origin main</code>
+                </div>
+                <button class="copy-btn" data-copy="git push origin main">Copy</button>
+            </div>
+
+            <div class="command">
+                <div>
+                    <h3>Pull Code</h3>
+                    <code>git pull origin main</code>
+                </div>
+                <button class="copy-btn" data-copy="git pull origin main">Copy</button>
+            </div>
+
+            <div class="command">
+                <div>
+                    <h3>Clone Repository</h3>
+                    <code>git clone repository-url</code>
+                </div>
+                <button class="copy-btn" data-copy="git clone repository-url">Copy</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <p class="tag">START YOUR JOURNEY</p>
+        <h2>Ready to Explore <span>GitHub?</span></h2>
+        <p>Start managing your projects and sharing your code with the world.</p>
+        <a href="https://github.com/signup" target="_blank" class="btn primary-btn">
+            Create GitHub Account ↗
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>Git<span>Hub.</span></h2>
+        <p>Learn GitHub. Build Projects. Grow Together.</p>
+        <p class="copyright">© 2026 GitHub Guide. Educational website.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
